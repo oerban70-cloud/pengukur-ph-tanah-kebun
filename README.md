@@ -5,7 +5,7 @@ tambah pupuk, cek dulu pH tanahnya. Alat kecil ini menusukkan probe pH ke
 tanah kebun dan menampilkan angka pH-nya di LCD — kalau pH di luar rentang
 ideal, buzzer berbunyi dan LED merah menyala.
 
-> 🎥 **Video demo (YouTube Shorts):** link menyusul setelah upload
+> 🎥 **Video demo (YouTube Shorts):** https://www.youtube.com/shorts/9TJ5WrolaQA
 
 ## Cara kerja
 
